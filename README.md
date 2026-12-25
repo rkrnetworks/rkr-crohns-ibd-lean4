@@ -36,3 +36,7 @@ lean RKR_Crohns_Master_17_Proof.lean
 ## Provenance & License
 - Author: Ravipati Ajay Kumar, RKR Networks LLP.
 - License: MIT (see `LICENSE`).
+
+## Added in `v1.1.0` — Oral Candidate Selectivity & Stability Bounds (`RKR_Crohns_Selectivity_Bounds_Proof.lean`)
+- 3 zero-axiom Lean 4 theorems (`0 sorry`, `0` custom axioms, `0 native_decide`) certifying strict 5-kinase off-target selectivity (`15/15` sweep for `RIPK2 5J7B` vs `p38α`, `VEGFR2`, `LCK`, `ABL1`, `JAK2`), potency, zero PAINS/Brenk/NIH alerts, synthetic accessibility, gut-restriction TPSA, and HOMO-LUMO gap stability across 13 oral candidates targeting `RIPK2`, `NLRP3`, and `TL1A`.
+- Only the Lean 4 formal verification proofs are MIT-licensed and published here; all underlying candidate structures and poses remain proprietary to RKR Medical (Part of RKR Networks).
