@@ -1,0 +1,31 @@
+{
+  "schema": "RKR-PQC-MANIFEST-v1",
+  "package": "rkr-medical-crohns-master-17-lean4",
+  "author": "Ravipati Ajay Kumar, RKR Networks LLP",
+  "hash_algorithms": [
+    "SHA-256",
+    "SHA3-512"
+  ],
+  "files": {
+    "RKR_Crohns_Master_17_Proof.lean": {
+      "bytes": 304347,
+      "sha256": "b3c864e0a2589c5ea768c9d59341a76fe827695be7273f0dad0478665959b4bf",
+      "sha3_512": "1706d29d0defdccd5d07124c11b4a32b4712062e18194774cdc0729391fb8992e19657a9f7af3cccbd5bbfbc767b0e2e3f5e9ebfbcea27727a718d5ea10b5720"
+    },
+    "README.md": {
+      "bytes": 4051,
+      "sha256": "d103c7ee5343e75e654ee02a2925d020aaba530d5ecc1e60f2545191a0e4582f",
+      "sha3_512": "ad7c3232949708d48961fe676035b57deb78f68d63608efceb68d46ac07632e29366f4443390a6c39eade8ab359a91a08299e7aee8d4e78ea349934e0d48d83c"
+    },
+    "LICENSE": {
+      "bytes": 1094,
+      "sha256": "8ce8b811de24f73f120ef040657f9f4949ae9b0037b477990a24143d433da6a7",
+      "sha3_512": "c6aff460291956191baa6d4ac421bb2fd4e16c5faebb6714c02a58c60ee5b4d0082318e0aeea242894cfa7732a0ffed0e926bc13c05b9c0c337b46b18d99d184"
+    },
+    "CITATION.cff": {
+      "bytes": 296,
+      "sha256": "5fbac1733e7111d8a6c654eaf6b3bbbaf1332430b47a679e50c2764446573031",
+      "sha3_512": "e1b55da127c4f8ed582ce79700900bce69152f7c88fc45dcf08fe8aafab683cd3f13d618e3e7e395080b6e784b9a32b66d73bd4470024c9b82bc6aee8c01337b"
+    }
+  }
+}

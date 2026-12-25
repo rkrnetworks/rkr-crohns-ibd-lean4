@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this verification suite, please cite it as below."
+title: "RKR Crohn's Disease & IBD — Unified 17-Proof Multi-Modal Lean 4 Verification Suite"
+authors:
+  - family-names: Ravipati
+    given-names: Ajay Kumar
+    affiliation: RKR Networks LLP
+license: MIT
